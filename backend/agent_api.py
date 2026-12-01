@@ -28,7 +28,7 @@ class DescMsg(BaseModel):
 def fetch_donar() -> str:
     """Fetches and returns all donor records. In the response, 'amount' is the donated amount and 'adminName' is who collected it."""
 
-    url = "https://pather-sathi-1.onrender.com/donors/records"
+    url = "https://pather-sathi-1-p6wk.onrender.com/donors/records"
     try:
         response = requests.get(url)
         if response.status_code == 200:
